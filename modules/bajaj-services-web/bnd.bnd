@@ -1,0 +1,7 @@
+Bundle-Name: bajaj-services-web
+Bundle-SymbolicName: com.bts.services
+Bundle-Version: 1.0.0
+Export-Package: com.bts.services.constants
+Provide-Capability:\
+	liferay.language.resources;\
+		resource.bundle.base.name="content.Language"
